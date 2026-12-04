@@ -172,7 +172,7 @@ const menuItems = [
    {
     nombre: "Tamarindo michelada",
     descripcion: "",
-    precio: 1000w0,
+    precio: 10000,
     categoria: "michelados",
     imagen: "https://res.cloudinary.com/dvx8yz3sc/image/upload/f_auto,q_auto,w_800,dpr_auto/v1768105018/vasomichelado_eynoic.jpg"
   },
